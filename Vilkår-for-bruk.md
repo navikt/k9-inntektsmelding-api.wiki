@@ -2,7 +2,7 @@ Dette dokumentet regulerer bruk av Navs API for sykdom i familien. Ved å bruke 
 vilkårene. Hvis man ikke aksepterer disse vilkårene, må man avstå fra å bruke API-et. Det vil da kun være mulig å bruke
 arbeidsgiverportalen på nav.no og Altinn for tjenestene som API-et leverer.
 
-[Bruksvilkår.pdf](https://github.com/navikt/k9-inntektsmelding-api/wiki/Bruksvilkar_NAV_API_FPSVP.pdf)
+[Bruksvilkår.pdf](https://github.com/navikt/k9-inntektsmelding-api/wiki/Bruksvilkår_NAV_sykdom_i_familien.pdf)
 
 **NB! Husk å sende oss kontaktinformasjon**
 

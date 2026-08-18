@@ -24,3 +24,5 @@ allerede har satt opp en bruker for å konsumere sykepenger sitt inntektsmelding
 Det som da er viktig å endre / legge til er scope for foreldrepenger inntektsmelding.
 
 [Swagger dokumentasjon - Api for sykdom i familien](https://k9-inntektsmelding-api.ekstern.dev.nav.no/swagger/)
+
+[Vilkår for bruk](https://github.com/navikt/k9-inntektsmelding-api/wiki/Vilkår-for-bruk)
