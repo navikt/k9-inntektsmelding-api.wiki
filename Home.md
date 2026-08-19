@@ -21,7 +21,7 @@ fra A-ordningen som skal inngå i beregningsgrunnlaget for månedsinntekt etter 
 [4. Autentisering og autorisering](https://github.com/navikt/k9-inntektsmelding-api/wiki/4.-Autentisering-og-autorisering)
 beskriver hvordan du registrerer systemet ditt i Altinn, oppretter systembruker og autentiserer deg mot APIet. Hvis du
 allerede har satt opp en bruker for å konsumere sykepenger sitt inntektsmelding API, vil mye av prosessen være identisk.
-Det som da er viktig å endre / legge til er scope for foreldrepenger inntektsmelding.
+Det som da er viktig å endre / legge til er scope for sykdom i familien inntektsmelding.
 
 [Swagger dokumentasjon - Api for sykdom i familien](https://k9-inntektsmelding-api.ekstern.dev.nav.no/swagger/)
 
