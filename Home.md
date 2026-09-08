@@ -26,3 +26,8 @@ Det som da er viktig å endre / legge til er scope for sykdom i familien inntekt
 [Swagger dokumentasjon - Api for sykdom i familien](https://k9-inntektsmelding-api.ekstern.dev.nav.no/swagger/)
 
 [Vilkår for bruk](https://github.com/navikt/k9-inntektsmelding-api/wiki/Vilkår-for-bruk)
+
+### Base url:
+Dev: https://k9-inntektsmelding-api.ekstern.dev.nav.no
+
+Prod: https://k9-inntektsmelding-api.nav.no
