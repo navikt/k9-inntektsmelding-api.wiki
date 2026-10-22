@@ -15,6 +15,9 @@ selve inntektsmeldingen — hva den inneholder, hvordan den sendes inn og hentes
 [2a. Refusjonskrav for omsorgspenger](https://github.com/navikt/k9-inntektsmelding-api/wiki/2a.-Refusjonskrav-omsorgspenger)
 beskriver hvordan arbeidsgiver kan sende inn refusjonskrav for omsorgspenger uten å ha mottatt en forespørsel fra Nav.
 
+[2b. Inntekt](https://github.com/navikt/k9-inntektsmelding-api/wiki/2b.-Inntekt) beskriver hvordan du henter inntekten
+som er rapportert til A-ordningen for en forespørsel, og gjennomsnittlig månedsinntekt.
+
 [3. Lønnsinntekter](https://github.com/navikt/k9-inntektsmelding-api/wiki/3.-Lønnsinntekter) viser hvilke inntektstyper
 fra A-ordningen som skal inngå i beregningsgrunnlaget for månedsinntekt etter Folketrygdloven § 8-28.
 
@@ -28,6 +31,7 @@ Det som da er viktig å endre / legge til er scope for sykdom i familien inntekt
 [Vilkår for bruk](https://github.com/navikt/k9-inntektsmelding-api/wiki/Vilkår-for-bruk)
 
 ### Base url:
+
 Dev: https://k9-inntektsmelding-api.ekstern.dev.nav.no
 
 Prod: https://k9-inntektsmelding-api.nav.no
